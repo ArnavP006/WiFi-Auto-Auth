@@ -1,0 +1,7 @@
+wifi_password = "mypassword123"  # stored Wi-Fi password
+entered = input("Enter WiFi password: ")
+
+if entered == wifi_password:
+    print("Connected to WiFi successfully!")
+else:
+    print("Authentication failed! Wrong password.")
